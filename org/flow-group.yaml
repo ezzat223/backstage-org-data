@@ -5,5 +5,7 @@ metadata:
   description: Engineering pillar responsible for MLOps and CI/CD flow
 spec:
   type: pillar
+  parent: software-guild
   children: []
+  members: []    # explicit membership list, alternative/supplement to User.spec.memberOf
 

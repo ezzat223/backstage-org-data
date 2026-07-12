@@ -7,3 +7,5 @@ spec:
   targets:
     - ./org/flow-group.yaml
     - ./org/mlops-platform-system.yaml
+    - ./org/software-guild-group.yaml
+    - ./org/platform-engineering-domain.yaml

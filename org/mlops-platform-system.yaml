@@ -5,4 +5,4 @@ metadata:
   description: Systems owned by the Flow pillar
 spec:
   owner: group:flow-pillar
-
+  domain: platform-engineering

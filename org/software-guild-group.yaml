@@ -1,0 +1,11 @@
+# org/software-guild-group.yaml
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: software-guild
+  description: The overarching software engineering guild
+spec:
+  type: guild
+  children:
+    - flow-pillar
+    # - other-pillar-name  (as they're modeled)
