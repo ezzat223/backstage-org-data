@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Location
+metadata:
+  name: flow-pillar-catalog
+  description: Entry point for all Flow pillar org-data entities
+spec:
+  targets:
+    - ./org/flow-group.yaml
+    - ./org/mlops-platform-system.yaml

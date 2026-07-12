@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: mlops-platform
+  description: Systems owned by the Flow pillar
+spec:
+  owner: group:flow-pillar
+

@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: flow-pillar
+  description: Engineering pillar responsible for MLOps and CI/CD flow
+spec:
+  type: pillar
+  children: []
+
